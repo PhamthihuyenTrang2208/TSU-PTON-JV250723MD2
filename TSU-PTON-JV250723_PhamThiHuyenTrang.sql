@@ -1,5 +1,5 @@
-create database managenment;
-use managenment;
+create database management;
+use management;
 
 create table customer(
 customer_id varchar(5) not null primary key,
